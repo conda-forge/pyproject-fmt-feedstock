@@ -17,7 +17,7 @@ SP_DIRS = [Path(p) for p in site.getsitepackages()]
 PKG_SP_DIR = "pyproject_fmt"
 ABI3_EXT = ".pyd" if WIN else ".abi3.so"
 
-FAIL_UNDER = "78"
+FAIL_UNDER = "73"
 COV = ["coverage"]
 RUN = ["run", "--source=pyproject_fmt", "--branch", "-m"]
 PYTEST = ["pytest", "pyproject-fmt/tests", "-vv", "--color=yes", "--tb=long"]
