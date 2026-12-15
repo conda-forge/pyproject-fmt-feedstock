@@ -49,6 +49,7 @@ requirements:
   host:
     - maturin >=1.16
     - pip
+    - python-sbom
     - python-sbom-backend >=0.1.1
     - if: is_abi3
       then:
