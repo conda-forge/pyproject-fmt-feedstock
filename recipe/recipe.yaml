@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.31.5"
+  version: "2.31.6"
   python_check_max: "3.15"
   cargo_wrapper: cargo-auditable-wrapper${{ ".sh" if unix else ".bat" }}
   unlink_tests: test_build_backend.py
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyproject-fmt/pyproject_fmt-${{ version }}.tar.gz
-  sha256: caf7adafe05eca707aeac09f888e758bb8186e2721523e3b2048b017aaed480f
+  sha256: 7d597732de1ea04b02526373f32071b2c5b367250e38fb33deeeb69d26a2dbf9
 
 build:
   number: 0
@@ -49,6 +49,8 @@ requirements:
   host:
     - maturin >=1.16
     - pip
+    - python-sbom
+    - python-sbom-backend >=0.1.1
     - if: is_abi3
       then:
         - python ${{ python_min }}.*
